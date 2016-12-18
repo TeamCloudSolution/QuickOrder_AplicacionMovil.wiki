@@ -54,6 +54,8 @@ Antes de comenzar la aplicación Ionic debes instalar y configurar algunos progr
 
 ![](https://raw.githubusercontent.com/elycita/farmacia/master/mesamovil.JPG)
  
+* Si hacemos un click en cualquier mesa, nos muestra esta pantalla para elegir los productos...
+
 ![](https://raw.githubusercontent.com/elycita/farmacia/master/actualizar.JPG)
 
 * En caso de que no se muestre las imágenes de la aplicación es porque el servidor JBoss tiene un puerto diferente a **8080**
