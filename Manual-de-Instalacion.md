@@ -40,12 +40,10 @@ Antes de comenzar la aplicación Ionic debes instalar y configurar algunos progr
 * Abrir la consola de comandos de Windows como administrador
 * Apuntar al directorio donde esta copiada nuestra aplicación móvil (En la siguiente imagen se puede apreciar que lo copie en el escritorio en una carpeta **aplicacion_movil**/**heladeriaBambi**  )
 
-* Ejecutar el siguiente comando **ionic serve**
-* Le muestra las siguientes opciones  
-
 ![](https://raw.githubusercontent.com/elycita/farmacia/master/ionicserve.JPG)
 
- Usted debe elegir la que dice localhost, en nuestro caso la opción **4**  enter
+*Para ejecutar y compilar la app en el navegador utilizaremos los siguientes comando: **ionic serve**
+* Se muestra varias opciones. Vamos a elegir la que dice localhost, la opción **4**   *enter*
 * Si tiene activado su Firewall de Windows, desplegará una ventana sobre alerta de seguridad
   le damos permitir acceso. 
 * Luego en el navegador le mostrará la siguiente imagen:
