@@ -48,9 +48,11 @@ Antes de comenzar la aplicación Ionic debes instalar y configurar algunos progr
   le damos permitir acceso. 
 * Luego en el navegador le mostrará la siguiente imagen:
  
-![](https://raw.githubusercontent.com/elycita/farmacia/master/mesas.JPG)
+![](https://raw.githubusercontent.com/elycita/farmacia/master/mesa2.JPG)
 
-* Para cambiar la presentación de la app *Click derecho inspeccionar* sobre la pantalla
+* Para cambiar la presentación de la app  *Click derecho inspeccionar* sobre la pantalla
+
+![](https://raw.githubusercontent.com/elycita/farmacia/master/mesamovil.JPG)
  
 ![](https://raw.githubusercontent.com/elycita/farmacia/master/actualizar.JPG)
 
