@@ -54,7 +54,7 @@ Antes de comenzar la aplicación Ionic debes instalar y configurar algunos progr
  
 ![](https://raw.githubusercontent.com/elycita/farmacia/master/actualizar.JPG)
 
-* En caso de que no se muestre las imágenes de la aplicación es porque anteriormente al instalar el servidor JBoss cambiamos el puerto diferente al *8080* 
+* En caso de que no se muestre las imágenes de la aplicación es porque el servidor JBoss tiene un puerto diferente a **8080**
 * Si nuestro Servidor JBoss no esta usando el puerto *http://127.0.0.1:8080* con el editor de textos de su preferencia abrimos la aplicación móvil para cambiar el puerto. 
 * Desplegará la siguiente estructura: 
 
