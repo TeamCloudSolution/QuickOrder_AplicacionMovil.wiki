@@ -38,7 +38,7 @@ Antes de comenzar la aplicación Ionic debes instalar y configurar algunos progr
 
 * Descargar la aplicación móvil del repositorio git hub  FALTA ENLACCEEEE y copiar en una unidad de su equipo
 * Abrir la consola de comandos de Windows como administrador
-* Apuntar al directorio donde esta copiada nuestra aplicación móvil copiada
+* Apuntar al directorio donde esta copiada nuestra aplicación móvil (En la siguiente imagen se puede apreciar que lo copie en el escritorio en una carpeta **aplicacion_movil**/**heladeriaBambi**  )
 
 * Ejecutar el siguiente comando **ionic serve**
 * Le muestra las siguientes opciones  
