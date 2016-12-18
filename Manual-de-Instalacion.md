@@ -1,6 +1,6 @@
 #  **Sobre este manual**
 ## Introducción
-Este manual describe como hacer la instalación del sistema.
+Este manual describe como hacer la instalación de la aplicación móvil.
 
 ## Alcance y público
 Orientado al personal que realiza la instalación de sistemas y deployment. 
